@@ -1,0 +1,15 @@
+com\mycompany\lawlearningweb\resources\JakartaEE10Resource.class
+controller\LoginServlet.class
+model\Quiz.class
+dao\QuizDAO.class
+controller\QuizServlet.class
+controller\SubmitQuizServlet$QuizResult.class
+controller\ChangePasswordServlet.class
+com\mycompany\lawlearningweb\JakartaRestConfiguration.class
+controller\MainController.class
+controller\WeakQuizServlet.class
+controller\SubmitQuizServlet.class
+dao\LawDAO.class
+dao\QuizStatsDAO.class
+model\LawDocument.class
+dao\UserDAO.class
